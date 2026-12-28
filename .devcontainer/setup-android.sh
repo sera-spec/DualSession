@@ -16,9 +16,9 @@ SDKMANAGER="$SDK_ROOT/cmdline-tools/latest/bin/sdkmanager"
 yes | "$SDKMANAGER" --sdk_root="$SDK_ROOT" --licenses >/dev/null || true
 "$SDKMANAGER" --sdk_root="$SDK_ROOT" \
   "platform-tools" \
-  "platforms;android-35" \
-  "build-tools;35.0.0"
+  "platforms;android-36" \
+  "build-tools;36.0.0"
 
 echo
 echo "Android SDK installed at: $SDK_ROOT"
-echo "Use: cd DualSession && gradle assembleDebug"
+echo "Build with: cd DualSession && ./gradlew assembleDebug"

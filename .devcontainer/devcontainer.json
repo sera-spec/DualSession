@@ -7,14 +7,14 @@
       "jdkDistro": "ms"
     },
     "ghcr.io/devcontainers/features/gradle:1": {
-      "version": "8.9"
+      "version": "8.14.3"
     }
   },
   "containerEnv": {
     "ANDROID_HOME": "/home/vscode/android-sdk",
     "ANDROID_SDK_ROOT": "/home/vscode/android-sdk"
   },
-  "postCreateCommand": "bash .devcontainer/setup-android.sh",
+  "postCreateCommand": "git submodule update --init --recursive && bash .devcontainer/setup-android.sh",
   "customizations": {
     "vscode": {
       "extensions": [

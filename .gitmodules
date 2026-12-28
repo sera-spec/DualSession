@@ -1,0 +1,4 @@
+[submodule "DualSession"]
+	path = DualSession
+	url = https://github.com/starlightjulie/TwinnDroid.git
+	branch = main
